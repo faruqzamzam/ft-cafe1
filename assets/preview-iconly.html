@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Preview Iconly</title>
+
+    <!-- Sesuaikan path CSS Iconly milik Mazer -->
+    <link rel="stylesheet" href="./assets/compiled/css/iconly.css">
+
+    <style>
+        .icon-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .icon-item {
+            width: 120px;
+            text-align: center;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .icon-item i {
+            font-size: 32px;
+        }
+
+        .icon-name {
+            margin-top: 10px;
+            font-size: 12px;
+            word-break: break-word;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Preview Iconly Mazer</h2>
+
+<div class="icon-grid" id="icons"></div>
+
+<script>
+const icons = [
+'Activity',
+'User',
+'User1',
+'Add-User',
+'Bag',
+'Bag-2',
+'Buy',
+'Category',
+'Chart',
+'Graph',
+'Wallet',
+'Work',
+'Home',
+'Setting',
+'Search',
+'Notification',
+'Profile',
+'Folder',
+'Document',
+'Calendar',
+'Camera',
+'Location',
+'Lock',
+'Unlock',
+'Show',
+'Hide',
+'Heart',
+'Star',
+'Ticket',
+'Message',
+'Image',
+'Play'
+];
+
+const container = document.getElementById('icons');
+
+icons.forEach(icon => {
+    container.innerHTML += `
+        <div class="icon-item">
+            <i class="iconly-bold${icon}"></i>
+            <div class="icon-name">
+                iconly-bold${icon}
+            </div>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>
